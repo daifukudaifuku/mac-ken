@@ -1,2 +1,2 @@
-# macken
+mac-ken
 ハンバーガーの券
